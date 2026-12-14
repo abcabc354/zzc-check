@@ -1,0 +1,8 @@
+/zzc-check
+bin/
+dist/
+*.exe
+*.out
+.env
+.env.*
+.DS_Store
